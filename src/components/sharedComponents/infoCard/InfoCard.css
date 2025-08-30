@@ -1,0 +1,30 @@
+.info-card {
+    display: flex;
+    border: 1px solid #eee;
+    padding: 1rem;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.info-card img {
+    width: 50px;
+    height: 50px;
+}
+
+.info-card-description {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-card-description span{
+    font-size: 36px;
+    display: block;
+    color: #1a2d62;
+    font-weight: 700
+}
+
+.info-card-description p {
+    font-size: 16px;
+    color: #888;
+    margin-top: 5px;
+}

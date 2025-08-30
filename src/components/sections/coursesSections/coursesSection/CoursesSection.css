@@ -1,0 +1,28 @@
+.Courses-section-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.Courses-section-container select {
+    width: fit-content;
+    align-self: flex-end;
+    padding: 1rem;
+    margin: 3rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+}
+
+.courses-layout {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1vw;
+    margin: 1vw;
+}
+
+@media(max-width: 1000px){
+    .courses-layout {
+        grid-template-columns: 1fr;
+    }
+}

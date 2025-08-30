@@ -1,0 +1,10 @@
+.cards {
+    display: flex;
+    gap: 5px;
+}
+
+@media (max-width: 1024px){
+    .cards {
+        flex-direction: column;
+    }
+}

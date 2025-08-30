@@ -1,0 +1,25 @@
+.popular-courses-section-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.popular-courses-section-container a:last-child {
+    align-self: center;
+    margin-bottom: 100px;
+}
+
+.courses-cards-section {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+
+@media (max-width: 991px) {
+    .courses-cards-section {
+        grid-template-columns: 1fr;
+    }
+}

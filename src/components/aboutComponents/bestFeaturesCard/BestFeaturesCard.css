@@ -1,0 +1,48 @@
+.best-features-card-container {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 1rem;
+    padding: 2.5rem;
+    transition: 0.3s;
+}
+
+.best-features-card-container:hover {
+    translate: 0 -0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.best-features-card-title  {
+    display: flex;
+    gap: 2rem;
+}
+
+.best-features-card-title span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 2rem;
+    color: #7A7A7A;
+    background-color: rgba(46,202,127,0.2);
+    border-radius: 50%;
+
+}
+
+.best-features-card-title  a {
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: #1a2d62;
+    margin-bottom: 1rem;
+    width: fit-content;
+    text-transform: capitalize;
+    overflow: hidden;
+    line-height: 2rem;
+    font-weight: 800;
+}
+
+.best-features-card-container p {
+    color: #888;
+}

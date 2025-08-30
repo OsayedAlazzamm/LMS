@@ -1,0 +1,23 @@
+.start-learning-section-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.topics-cards-section {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+    margin: 3rem;
+}
+
+@media (max-width: 991px){
+    .topics-cards-section {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 575px){
+    .topics-cards-section {
+        grid-template-columns: 1fr;
+    }
+}

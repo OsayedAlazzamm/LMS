@@ -1,0 +1,34 @@
+.learn-new-skills-section-container {
+    display: flex;
+    align-items: center;
+    padding: 5rem;
+}
+
+.learn-new-skills-section-container img{
+    max-width: 50vw;
+    height: auto;
+}
+
+.learn-new-skills-section-container h2 {
+    color: #1a2d62;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 54px;
+    font-size: 44px;
+    text-transform: capitalize;
+}
+
+.learn-new-skills-section-container h2 span {
+    color: #2eca7f;
+    text-decoration: underline;
+}
+
+.learn-new-skills-section-container p {
+    color: #888;
+}
+
+@media (max-width: 1024px){
+    .learn-new-skills-section-container {
+        flex-direction: column;
+    }
+}

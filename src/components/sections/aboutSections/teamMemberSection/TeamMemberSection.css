@@ -1,0 +1,25 @@
+.team-member-section-container {
+   display: flex;
+   flex-direction: column;
+   margin-top: 10vh;
+}
+
+.instructors-cards {
+   display: grid;
+   grid-template-columns: repeat(4,1fr);
+   margin: 3vw;
+   gap: 2vw;
+}
+
+ @media(max-width: 981.9px) {
+   .instructors-cards {
+      grid-template-columns: repeat(2,1fr);
+   }
+   
+ }
+
+ @media(max-width: 470px) {
+   .instructors-cards {
+      grid-template-columns: 1fr;
+   }
+ }

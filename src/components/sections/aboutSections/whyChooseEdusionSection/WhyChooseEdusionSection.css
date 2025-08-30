@@ -1,0 +1,17 @@
+.why-choose-edusion-section-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.why-choose-edusion-section-cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1vw;
+    margin: 3vw;
+}
+
+@media(max-width:1000px) {
+    .why-choose-edusion-section-cards {
+        grid-template-columns: 1fr;
+    }
+}

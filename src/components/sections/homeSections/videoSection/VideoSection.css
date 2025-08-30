@@ -1,0 +1,64 @@
+.video-section {
+  height: 75vh; 
+  background-image: url("../../../../assets/images/videoThumbnail"); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.video-section::before{
+    content: "";
+    background-color: #1a2d62;
+    opacity: 0.4;
+    width: 100%;
+    height: inherit;
+}
+
+
+.overlay1 {
+  background-color: #2eca7f7f;
+  padding:60px;
+  border-radius: 60px 35px 60px 35px;
+  animation: play-spinner 5s linear infinite ;
+  position: absolute;
+}
+
+.overlay2 {
+  background-color: #2eca7f49;
+  padding: 75px;
+  border-radius: 55px 75px 55px 75px;
+  animation: play-spinner 5s linear infinite ;
+  position: absolute;
+}
+
+.video-section a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 37.5px;
+}
+
+.overlay2+div {
+    width: 75px;
+    height: 75px;
+    background-color: #2eca7f;
+    color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    text-align: center;
+    align-content: center;
+    cursor: pointer;
+}
+
+@keyframes play-spinner{
+
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

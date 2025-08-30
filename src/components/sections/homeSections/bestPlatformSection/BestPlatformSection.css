@@ -1,0 +1,108 @@
+.platform-section-container {
+    background-image: url("../../../../assets/images/best-platform-background.png");
+    display: flex;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+    transition-delay: 0.3s;
+}
+
+.fade-in {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.platform-section-container img {
+    height: auto;
+    max-width: 100%;
+}
+.platform-section-description {
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+}
+
+.platform-section-description h4 {
+    font-weight: 700;
+    font-size: 18px;
+    color: #2eca7f;
+    margin-bottom: 10px;
+}
+
+.platform-section-description h2 {
+    color: #1a2d62;
+    font-weight: 800;
+    font-size: 48px;
+    margin-bottom: 20px
+}
+
+.platform-section-description h2 span {
+    color: #2eca7f;
+    text-decoration: underline;
+
+}
+
+.platform-section-description p {
+    color: #888;
+}
+
+.platform-section-description ul {
+    list-style-type: none;
+}
+
+.platform-section-description ul li {
+    font-weight: 600;
+    line-height: 36px;
+    font-size: 18px;
+    color: #1a2d62;
+}
+
+.platform-section-description ul li span {
+    color: #fff;
+    padding: 3px 7px;
+    margin-right: 10px;
+    border-radius: 3px;
+    background-color: #2eca7f;
+}
+
+.platform-section-description a {
+    text-decoration: none;
+    position: relative;
+    padding: 18px 22px;
+    color: #1a2d62;
+    z-index: 1;
+    width: fit-content;
+}
+
+.platform-section-description a:hover {
+    color: #fff;
+}
+
+.platform-section-description a::before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 56px;
+    height: 56px;
+    background-color: #2eca7f;
+    opacity: 0.2;
+    border-radius: 50%;
+    left: 0;
+    top: 0; 
+    transition: all 0.3s ease; 
+    z-index: -1;
+}
+
+.platform-section-description a:hover::before {
+  width: 100%;
+  opacity: 1;
+  border-radius: 150px; 
+            
+}
+
+@media(max-width: 991px){
+    .platform-section-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

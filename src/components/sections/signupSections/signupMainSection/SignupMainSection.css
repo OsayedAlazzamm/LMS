@@ -1,0 +1,26 @@
+.signup-main-section-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.signup-main-section-container img {
+    max-width: 100%;
+    height: auto;
+}
+
+.signup-main-section-container h3 {
+    color: #1a2d62;
+}
+
+.signup-main-section-container p {
+    color: #888;
+    padding-left: 0.5rem;
+}
+
+.signup-main-section-container a {
+    text-decoration: none;
+    color: #00b769;
+}

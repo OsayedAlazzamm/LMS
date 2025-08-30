@@ -1,0 +1,42 @@
+.btn {
+  padding: 9px 30px;
+  margin: 5px;
+  border-radius: 100px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color  0.3s ease;
+}
+
+
+.btn.green {
+  background-color: #2eca7f;
+  color: #fff;
+  
+}
+
+.btn.green:hover {
+  background-color: #1a2d62;
+}
+
+.btn.white {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #eee;
+}
+
+.btn.white:hover {
+  background: #2eca7f;
+  color: #fff;
+}
+
+.btn.search {
+  background: #2eca7f;
+  color: #fff;
+  padding: 1rem 1.5rem;
+}
+
+.btn.search:hover {
+  background: #1a2d62;
+}

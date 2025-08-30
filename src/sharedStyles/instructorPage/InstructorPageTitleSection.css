@@ -1,0 +1,116 @@
+.instructor-page-title-section-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.bg-image {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2vw;
+    background-image: url("../../assets/images/instructor-page-cover-photo.jpg");
+    max-width: 100%;
+    height: 55vh;
+    margin-right:  5vw;
+    margin-left: 5vw;
+    padding-left: 4vw;
+    padding-right: 4vw;
+    border-radius: 0.5rem;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.bg-image img {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    border: 0.3rem solid #fff;
+    border-radius: 0.6rem;
+    height: auto;
+    max-width: 20%;  
+    flex-grow: 1;    
+}
+
+.instructor-info {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 2;
+    font-size: 3vh;
+}
+
+.rate-and-social-media-links {
+    display: flex;
+    gap: 3vw;
+    flex-grow: 0;
+    font-size: 3vh;
+}
+
+.rate-and-social-media-links a {
+    color: #fff;
+}
+
+.biography-section {
+    margin:auto 5vw;
+}
+
+.biography-section h3 {
+    color: #1a2d62;
+}
+
+.biography-section p {
+    color: #888;
+}
+
+.instructor-courses-header {
+    margin-left: 5vw;
+    color: #1a2d62;
+}
+
+.instructor-courses-layout {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin:auto 5vw;
+    margin-bottom: 5vw;
+    gap: 2vw;
+}
+
+@media(max-width: 1439.9px){
+    .instructor-courses-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 768.9px){
+    .bg-image {
+        flex-direction: column;
+        padding-top: 4vh;
+        padding-bottom: 4vh;
+    }
+    .bg-image img {
+        max-width: 30%;
+    }
+    .instructor-info {
+        align-items: center;
+    }
+}
+
+@media(max-width: 600.9px) {
+    .bg-image img {
+        max-width: 40%;
+    }
+}
+
+@media(max-width: 450px) {
+    .bg-image img {
+        max-width: 50%;
+    }
+}
+
+@media(max-width: 375px) {
+    .bg-image img {
+        max-width: 60%;
+    }
+}

@@ -1,0 +1,43 @@
+.section-title {
+    margin-top: 3rem;
+    margin-left: 3rem;   
+}
+
+.section-title h2 {
+    width: 60%;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #2eca7f;
+}
+
+.section-title h2 span {
+    position: relative;
+}
+
+.section-title h2 span::before {
+    content: "";
+    background-color: #2eca7f;
+    width: 5rem;
+    height: 1px;
+    position: absolute;
+    left: 1rem;
+    bottom: 50%;
+}
+
+.section-title p {
+    width: 60%;
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-top: 0;
+    text-transform: capitalize;
+    line-height: 1;
+    color: #1a2d62;
+}
+
+.section-title span {
+    text-decoration: underline;
+    color: #2eca7f;
+}

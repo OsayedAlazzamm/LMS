@@ -1,0 +1,29 @@
+.faq-section-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10vh;
+}
+
+.faq-section-content {
+    display: flex;
+    align-items: center;
+}
+
+.questions-container {
+    display:  flex;
+    justify-content: center;
+}
+
+.faq-section-content img {
+    max-width: 100%;
+    height: auto;
+    margin: 5vw;
+}
+
+@media(max-width: 1024px) {
+    .faq-section-content {
+        flex-direction: column;
+        gap: 5vw;
+    }
+}
+

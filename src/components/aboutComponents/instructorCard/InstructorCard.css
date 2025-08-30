@@ -1,0 +1,103 @@
+.instructor-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #eee;
+    padding-top: 0;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+    transition-delay: 0.2s;
+}
+
+.fade-in {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.instructor-card-container .image {
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+}
+
+.instructor-card-container .image img {
+    max-width: 100%;
+    height: auto;
+}
+
+.instructor-card-container .image::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0; 
+    background-color: rgba(255, 255, 255, 0.336); 
+    transition:  0.3s;
+}
+
+.instructor-card-container .image:hover::after {
+    height: 100%;
+}
+
+.social-media-accounts {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 3rem;
+    height: 55%;
+    background-color: #2eca7f;
+    border-radius: 0px 0px 5rem 5rem;
+    position: absolute;
+    right: 1rem;
+    top: 0;
+    z-index: 1;
+}
+
+.social-media-accounts a {
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: #fff;
+}
+
+.instructor-card-description {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem;
+}
+
+.instructor-card-description a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #2eca7f;
+}
+
+.instructor-card-description span {
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: #888;
+    position: relative;
+}
+
+.instructor-card-info {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.instructor-card-info span {
+    text-decoration: underline;
+    color: #1a2d62;
+}
+
+i {
+    text-decoration: none;
+    color: #2eca7f;
+    font-size: 1.2rem;
+}

@@ -1,0 +1,36 @@
+.contact-info-section-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.contact-info-section-container div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-info-section-container div h4 {
+    text-transform: capitalize;
+    margin-bottom: 1.25rem;
+    font-weight: 700;
+    color: #1a2d62;
+}
+
+.contact-info-section-container div p {
+    color: #888;
+}
+
+.contact-info-section-container i {
+    font-size: 2.6rem;
+    color: #2eca7f;
+    
+}
+
+@media(max-width: 680px){
+    .contact-info-section-container {
+        flex-direction: column;
+    }
+}
