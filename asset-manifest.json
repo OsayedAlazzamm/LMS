@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/LMS/static/css/main.40a41922.css",
+    "main.css": "/LMS/static/css/main.243a57bf.css",
     "main.js": "/LMS/static/js/main.2117fcfd.js",
     "static/js/453.f855312a.chunk.js": "/LMS/static/js/453.f855312a.chunk.js",
     "static/media/best-platform-background.png": "/LMS/static/media/best-platform-background.6c75675b7dfceb5c43be.png",
@@ -36,12 +36,12 @@
     "static/media/course7-image.jpg": "/LMS/static/media/course7-image.6d983d037905b18f7488.jpg",
     "static/media/smile-face.png": "/LMS/static/media/smile-face.a7a67dde049fea2fb289.png",
     "index.html": "/LMS/index.html",
-    "main.40a41922.css.map": "/LMS/static/css/main.40a41922.css.map",
+    "main.243a57bf.css.map": "/LMS/static/css/main.243a57bf.css.map",
     "main.2117fcfd.js.map": "/LMS/static/js/main.2117fcfd.js.map",
     "453.f855312a.chunk.js.map": "/LMS/static/js/453.f855312a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.40a41922.css",
+    "static/css/main.243a57bf.css",
     "static/js/main.2117fcfd.js"
   ]
 }
