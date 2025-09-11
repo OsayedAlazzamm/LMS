@@ -1,13 +1,13 @@
 .login-form-section-container {
     display: flex;
-    flex-direction: column;
+    flex-direction: column; 
 }
 
 .login-form-section-container form {
     display: flex;
-    flex-direction: column;
+    flex-direction: column; 
     width: 35%;
-    margin: 5%;
+    margin: 5vh;
     padding: 2rem;
     border: 1px solid #eee;
     border-radius: 0.6rem;
@@ -55,4 +55,10 @@
 
 .login-form-section-container button:hover {
     background-color: #29b270;
+}
+
+@media(max-width: 602px) {
+    .login-form-section-container form {
+        width: 60%;
+    }   
 }
