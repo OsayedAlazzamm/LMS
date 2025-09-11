@@ -19,7 +19,7 @@
     margin-bottom: 20px;
 }
 
-.hero-section p {
+.hero-section>p:first-of-type {
     color: #888;
     margin-left: 7vh;
     margin-right: 7vh;
